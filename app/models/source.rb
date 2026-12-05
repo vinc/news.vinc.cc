@@ -64,7 +64,6 @@ class Source
 
   ALIASES = {
     "hn" => "hackernews",
-    "ih" => "indiehackers",
     "w" => "wikipedia"
   }.freeze
 
