@@ -7,16 +7,17 @@ git_source(:github) do |repo_name|
   "https://github.com/#{repo_name}.git"
 end
 
-ruby "2.7.7"
+ruby "3.2.0"
 
 # Bundle edge Rails instead: gem 'rails', github: 'rails/rails'
-gem "rails", "~> 5.2.8.1"
+gem "rails", "~> 7.0.8"
+gem "sprockets-rails"
 # Use Puma as the app server
 gem "puma", "~> 6.1"
 # Use SCSS for stylesheets
 gem "sassc-rails"
-# Use Uglifier as compressor for JavaScript assets
-gem "uglifier", ">= 1.3.0"
+# Use Terser as compressor for JavaScript assets
+gem "terser"
 # Use CoffeeScript for .coffee assets and views
 # gem 'coffee-rails', '~> 4.2'
 # See https://github.com/rails/execjs#readme for more supported runtimes
@@ -46,10 +47,9 @@ end
 group :development do
   # Access an IRB console on exception pages or by using <%= console %> anywhere in the code.
   gem "listen", "~> 3.8.0"
-  gem "web-console", ">= 3.3.0"
+  gem "web-console", ">= 4.1.0"
   # Spring speeds up development by keeping your application running in the background. Read more: https://github.com/rails/spring
   gem "spring"
-  gem "spring-watcher-listen", "~> 2.1.0"
 
   gem "rubocop"
   gem "rubocop-performance"
@@ -59,18 +59,18 @@ end
 
 gem "bootstrap", "~> 5.3.1"
 gem "redis"
-gem "redis-rails"
 gem "rest-client"
 gem "wikicloth", github: "nricciar/wikicloth" # last gem release v0.8.3 is outdated
 gem "rss"
 
 source "https://rails-assets.org" do
   gem "rails-assets-core-typeahead"
+  gem "rails-assets-jquery" # dependency of core-typeahead, only on rails-assets.org
   gem "rails-assets-store"
   gem "rails-assets-tether", ">= 1.3.3"
 end
 
 group :test do
   gem "capybara"
-  gem "rspec-rails", "~> 5.1"
+  gem "rspec-rails", "~> 6.1"
 end
