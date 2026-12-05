@@ -16,10 +16,6 @@ RSpec.feature "Search", type: :feature do
     click_button "Search"
     expect(page).to have_text("Showing 10 results")
 
-    fill_in "Query", with: "reddit programming netsec"
-    click_button "Search"
-    expect(page).to have_text("Showing 25 results")
-
     fill_in "Query", with: "wikipedia current events"
     click_button "Search"
     expect(page).to have_text("Showing 3 results")

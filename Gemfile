@@ -61,8 +61,6 @@ gem "bootstrap", "~> 5.3.1"
 gem "redis"
 gem "redis-rails"
 gem "rest-client"
-gem "twitter"
-gem "twitter-text"
 gem "wikicloth", github: "nricciar/wikicloth" # last gem release v0.8.3 is outdated
 gem "rss"
 

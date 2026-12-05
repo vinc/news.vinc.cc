@@ -7,12 +7,6 @@ https://news.vinc.cc
 - https://news.vinc.cc/search?q=hackernews // hackernews homepage
 - https://news.vinc.cc/search?q=hn+sort:top+limit:10 // filters
 - https://news.vinc.cc/search?q=hn+rust+time:month // hackernews search
-- https://news.vinc.cc/search?q=reddit+programming // subreddit
-- https://news.vinc.cc/search?q=r+askscience+science+space // multireddit
-- https://news.vinc.cc/search?q=r+news+worldnews+sort:top+time:week+limit:10
-- https://news.vinc.cc/search?q=twitter+exoplanets // twitter search
-- https://news.vinc.cc/search?q=t+exoplanets+type:recent+limit:100
-- https://news.vinc.cc/search?q=t+puppy+filter:images+type:popular+sort:top
 - https://news.vinc.cc/search?q=wikipedia+current+events // wikipedia special news page
 - https://news.vinc.cc/search?q=w+current+events+time:week
 
@@ -34,8 +28,6 @@ dokku config:set --global DOKKU_LETSENCRYPT_EMAIL=alice@example.com
 # App setup
 dokku apps:create news
 dokku domains:add news news.example.com
-dokku config:set news TWITTER_KEY=xxxxx
-dokku config:set news TWITTER_SECRET=xxxxx
 dokku config:set news NEWSAPI_KEY=xxxxx
 dokku config:set news REHOST_URL=https://rehost.vinc.cc
 dokku letsencrypt news
