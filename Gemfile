@@ -13,7 +13,7 @@ ruby "3.2.0"
 gem "rails", "~> 7.0.8"
 gem "sprockets-rails"
 # Use Puma as the app server
-gem "puma", "~> 6.1"
+gem "puma", "~> 7.2"
 # Use SCSS for stylesheets
 gem "sassc-rails"
 # Use Terser as compressor for JavaScript assets
@@ -51,10 +51,10 @@ group :development do
   # Spring speeds up development by keeping your application running in the background. Read more: https://github.com/rails/spring
   gem "spring"
 
-  gem "rubocop"
-  gem "rubocop-performance"
-  gem "rubocop-rails"
-  gem "rubocop-rspec"
+  gem "rubocop", require: false
+  gem "rubocop-performance", require: false
+  gem "rubocop-rails", require: false
+  gem "rubocop-rspec", require: false
 end
 
 gem "bootstrap", "~> 5.3.1"
