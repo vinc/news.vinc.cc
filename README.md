@@ -19,9 +19,8 @@ https://news.vinc.cc
 ## Self-hosting
 
 This web app can run on your own server! You will need Redis to cache the HTTP
-requests it's making to its news sources, and Mongo to store the user data
-encrypted on the client side without knowing the key. The latter is completely
-optional if you don't intend to synchronize between devices.
+requests it's making to its news sources. Saved queries and read links are kept
+in the browser's local storage.
 
 Heroku or a similar self-hosted PaaS like [Dokku](http://dokku.viewdocs.io/dokku/)
 is recommended. Here is the setup with the latter:
@@ -29,7 +28,6 @@ is recommended. Here is the setup with the latter:
 ```bash
 # Dokku setup
 dokku plugin:install https://github.com/dokku/dokku-redis.git redis
-dokku plugin:install https://github.com/dokku/dokku-mongo.git mongo
 dokku plugin:install https://github.com/dokku/dokku-letsencrypt.git
 dokku config:set --global DOKKU_LETSENCRYPT_EMAIL=alice@example.com
 
@@ -43,8 +41,6 @@ dokku config:set news REHOST_URL=https://rehost.vinc.cc
 dokku letsencrypt news
 dokku redis:create news-redis
 dokku redis:link news-redis news
-dokku mongo:create news-database
-dokku mongo:link news-database news
 ```
 
 You can then deploy like this:

@@ -58,7 +58,6 @@ group :development do
 end
 
 gem "bootstrap", "~> 5.3.1"
-gem "mongoid", "~> 6.1.0"
 gem "redis"
 gem "redis-rails"
 gem "rest-client"
@@ -69,7 +68,6 @@ gem "rss"
 
 source "https://rails-assets.org" do
   gem "rails-assets-core-typeahead"
-  gem "rails-assets-crypto-js"
   gem "rails-assets-store"
   gem "rails-assets-tether", ">= 1.3.3"
 end

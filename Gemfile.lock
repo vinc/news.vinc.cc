@@ -10,8 +10,15 @@ GIT
       twitter-text (>= 2.1)
 
 GEM
-  remote: https://rubygems.org/
   remote: https://rails-assets.org/
+  specs:
+    rails-assets-core-typeahead (1.3.3)
+      rails-assets-jquery (>= 1.11)
+    rails-assets-store (2.14.2)
+    rails-assets-tether (2.0.0)
+
+GEM
+  remote: https://rubygems.org/
   specs:
     actioncable (5.2.8.1)
       actionpack (= 5.2.8.1)
@@ -68,7 +75,6 @@ GEM
       autoprefixer-rails (>= 9.1.0)
       popper_js (>= 2.11.8, < 3)
       sassc-rails (>= 2.0.0)
-    bson (4.15.0)
     buftok (0.2.0)
     builder (3.2.4)
     byebug (11.1.3)
@@ -145,11 +151,6 @@ GEM
     mini_mime (1.1.5)
     mini_portile2 (2.8.4)
     minitest (5.20.0)
-    mongo (2.19.1)
-      bson (>= 4.14.1, < 5.0.0)
-    mongoid (6.1.1)
-      activemodel (~> 5.0)
-      mongo (>= 2.4.1, < 3.0.0)
     msgpack (1.7.2)
     multipart-post (2.3.0)
     naught (1.1.0)
@@ -192,12 +193,7 @@ GEM
       bundler (>= 1.3.0)
       railties (= 5.2.8.1)
       sprockets-rails (>= 2.0.0)
-    rails-assets-core-typeahead (1.3.3)
-      rails-assets-jquery (>= 1.11)
-    rails-assets-crypto-js (3.1.9.1)
     rails-assets-jquery (3.7.0)
-    rails-assets-store (2.14.2)
-    rails-assets-tether (2.0.0)
     rails-dom-testing (2.2.0)
       activesupport (>= 5.0.0)
       minitest
@@ -363,11 +359,9 @@ DEPENDENCIES
   jbuilder (~> 2.5)
   jquery-rails
   listen (~> 3.8.0)
-  mongoid (~> 6.1.0)
   puma (~> 6.1)
   rails (~> 5.2.8.1)
   rails-assets-core-typeahead!
-  rails-assets-crypto-js!
   rails-assets-store!
   rails-assets-tether (>= 1.3.3)!
   redis
@@ -393,4 +387,4 @@ RUBY VERSION
    ruby 2.7.7p221
 
 BUNDLED WITH
-   2.1.4
+   2.4.1
